@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inovasi Digital - MESRAMURIDBM</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .page { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem; opacity: 0; transform: translateY(20px); transition: opacity 1s ease, transform 1s ease; }
+    .page.visible { opacity: 1; transform: translateY(0); }
+    .bounce { animation: bounce 2s infinite; }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-10px);}
+      60% {transform: translateY(-5px);}
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800" id="top">
+  <!-- Header -->
+  <header class="bg-indigo-600 text-white p-6 shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/2729/2729007.png" alt="logo" class="w-8 h-8">
+        <h1 class="text-2xl font-bold">MESRAMURIDBM</h1>
+      </div>
+      <!-- Navigation -->
+      <nav class="mt-4 md:mt-0">
+        <ul class="flex space-x-4 text-sm font-medium">
+          <li><a href="#isu" class="hover:underline">Isu</a></li>
+          <li><a href="#inovasi-lepas" class="hover:underline">Inovasi Lepas</a></li>
+          <li><a href="#idea" class="hover:underline">Idea Inovasi</a></li>
+          <li><a href="#struktur" class="hover:underline">Struktur</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="page bg-indigo-100 relative overflow-hidden" id="hero">
+    <img src="https://cdn-icons-png.flaticon.com/512/4333/4333609.png" class="w-20 absolute top-6 left-6 bounce" alt="kartun ceria">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl font-semibold mb-4">Inovasi Digital untuk Pendidikan Inklusif</h2>
+      <p>Platform ini bertujuan membantu murid berbeza keupayaan meningkatkan kemahiran membaca, ejaan, dan pemahaman Bahasa Melayu secara interaktif.</p>
+    </div>
+    <a href="#isu" class="mt-10 inline-block bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700">➡️ Seterusnya</a>
+  </section>
+
+  <!-- Isu -->
+  <section id="isu" class="page bg-white">
+    <h2 class="text-2xl font-bold text-indigo-700 mb-6">Isu Inovasi Digital</h2>
+    <ul class="space-y-4 text-lg">
+      <li>📘 Masalah Bacaan Murid Disleksia</li>
+      <li>🔄 Kesilapan Bacaan Spesifik</li>
+      <li>📉 Penguasaan Bacaan Rendah</li>
+      <li>✏️ Masalah 3M (Membaca, Menulis, Mengira)</li>
+    </ul>
+    <div class="mt-10 flex space-x-4">
+      <a href="#top" class="bg-gray-200 px-4 py-2 rounded-full hover:bg-gray-300">⬆️ Ke Atas</a>
+      <a href="#inovasi-lepas" class="bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700">➡️ Seterusnya</a>
+    </div>
+  </section>
+
+  <!-- Inovasi Lepas -->
+  <section id="inovasi-lepas" class="page bg-gray-100">
+    <h2 class="text-2xl font-bold text-indigo-700 mb-6">Inovasi Lepas & Kelemahan</h2>
+    <div class="grid md:grid-cols-2 gap-6 max-w-4xl">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold mb-2">📖 Buku / Lembaran Kerja</h3>
+        <p>- Tidak interaktif<br>- Tiada sokongan audio/visual<br>- Kandungan statik</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold mb-2">📱 Aplikasi Mudah Alih</h3>
+        <p>- Tidak konsisten tanpa guru<br>- Tidak khusus untuk jenis disleksia<br>- Dipengaruhi sikap pengguna</p>
+      </div>
+    </div>
+    <div class="mt-10 flex space-x-4">
+      <a href="#isu" class="bg-gray-200 px-4 py-2 rounded-full hover:bg-gray-300">⬅️ Sebelumnya</a>
+      <a href="#idea" class="bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700">➡️ Seterusnya</a>
+    </div>
+  </section>
+
+  <!-- Idea Inovasi -->
+  <section id="idea" class="page bg-indigo-50">
+    <h2 class="text-2xl font-bold text-indigo-700 mb-6">Idea Inovasi: MESRAMURIDBM</h2>
+    <div class="grid md:grid-cols-2 gap-6 max-w-4xl">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold mb-2">🎯 Objektif</h3>
+        <ul class="text-left list-disc ml-6">
+          <li>Meningkatkan kemahiran membaca & ejaan</li>
+          <li>Bahan PdP interaktif & fleksibel</li>
+          <li>Guru boleh menyemak prestasi murid</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold mb-2">⚙️ Ciri-Ciri</h3>
+        <ul class="text-left list-disc ml-6">
+          <li>Mod bacaan interaktif</li>
+          <li>Latihan ejaan & fonologi</li>
+          <li>Gamifikasi & motivasi</li>
+          <li>Komponen interaktif</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 flex space-x-4">
+      <a href="#inovasi-lepas" class="bg-gray-200 px-4 py-2 rounded-full hover:bg-gray-300">⬅️ Sebelumnya</a>
+      <a href="#struktur" class="bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700">➡️ Seterusnya</a>
+    </div>
+  </section>
+
+  <!-- Struktur -->
+  <section id="struktur" class="page bg-gray-200">
+    <h2 class="text-2xl font-bold text-indigo-700 mb-6">Struktur Laman Web</h2>
+    <ol class="list-decimal space-y-2 text-lg text-left">
+      <li>Laman Utama</li>
+      <li>Mod Bacaan Asas</li>
+      <li>Mod Pemahaman & Ejaan</li>
+      <li>Mod Disleksia Khas</li>
+      <li>Permainan / Interaktif / Kuiz</li>
+      <li>Rakaman Sebutan & Maklum Balas</li>
+      <li>Sumber Ibu Bapa / Penjaga</li>
+    </ol>
+    <div class="mt-10 flex space-x-4">
+      <a href="#idea" class="bg-gray-200 px-4 py-2 rounded-full hover:bg-gray-300">⬅️ Sebelumnya</a>
+      <a href="#top" class="bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700">⬆️ Ke Atas</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-600 text-white p-6 text-center relative">
+    <img src="https://cdn-icons-png.flaticon.com/512/2913/2913461.png" class="w-12 absolute left-6 bottom-6 animate-bounce" alt="kartun ceria">
+    <p>&copy; 2025 MESRAMURIDBM | Dibangunkan oleh Mitresh Naidu, Amirul Asymal, Asyraf Aiman, Aiman Haziqdanial Hakim, Aidil Azmeer</p>
+  </footer>
+
+  <script>
+    // Tambah kelas animasi apabila seksyen kelihatan
+    const sections = document.querySelectorAll('.page');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
